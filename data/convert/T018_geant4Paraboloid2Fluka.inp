@@ -6,15 +6,15 @@ RPP BLKBODY -20.0 20.0 -20.0 20.0 -20.0 20.0
 RPP B000001 -10.0 10.0 -10.0 10.0 -10.0 10.0
 $start_transform T0002
 * p_pv1 ps
-QUA B0002_01 1 1 0 0 0 0 0 0 -0.442 -1.145
+QUA B0002_01 1 1 0 0 0 0 0 0 -0.221 -1.145
 $end_transform
 $start_transform T0002
 * p_pv1 ps
-XYP B0002_02 2.5
+XYP B0002_02 5.0
 $end_transform
 $start_transform T0002
 * p_pv1 ps
-XYP B0002_03 -2.5
+XYP B0002_03 -5.0
 $end_transform
 END
 * p_pv1
