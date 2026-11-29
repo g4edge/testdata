@@ -1171,7 +1171,7 @@ XXRT85DP     5 +XXVc85dp -XXVc85da -XXVc85bh | +XXVt85p1 -XXVt85b1 | +XXVt85p2 -
 * TDC8 and connection TT84-TT85 soil
 XXRC8O0      5 +XXVc8o0 -XXVt3o0 -XXVt3c1 -XXVt3c3 -XXVt85c7 -XXVt85c8 -XXVt84c1
                -XXVt84a1 -XXVt84c2 -XXVtmc1 -XXVt85a5 -XXVc8c1 -XXVc8c2
-               - XXVc8c3 -XXVc8c4 -XXVt3s2 -XXVt3s1
+               -XXVc8c3 -XXVc8c4 -XXVt3s2 -XXVt3s1
                -XXVt84p1 -XXVt84b1 -XXVc8gc1 -XXVc8ga2 -XXVc8a4 -XXVt84c3 -XXVt84c4 -XXVc8gb1 -XXVt84bh
                | +XXVt85s4 -XXVc8c1 -XXVt84bh -XXVt85s1 -XXVt85s2 | +XXVc8o0 +XXVt85s1 +XXVt85s4 | +XXVc8o0
                +XXVt85s1 +XXVt85s5 |+XXVc8o0 +XXVt85s2 +XXVt85s4 | +XXVc8o0 +XXVt85s2 +XXVt85s5 |
