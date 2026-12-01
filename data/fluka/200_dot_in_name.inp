@@ -1,0 +1,14 @@
+GEOBEGIN                                                              COMBNAME
+    0    0
+RPP blackhole  -500. 500. -500. 500. -500. 500.
+RPP tcr.h.ca   -50. 50. -50. 50. -50. 50.
+RCC tcrm.c2.   0.0 0.0 -10.0 0.0 0.0 20.0 5.0
+END
+blackhole    5 +blackhole -tcr.h.ca
+tcr.reg      5 +tcr.h.ca -tcrm.c2.
+tcrm.c2.     5 +tcrm.c2.
+END
+GEOEND
+ASSIGNMA    BLCKHOLE blackhole
+ASSIGNMA      COPPER   tcr.reg
+ASSIGNMA    TUNGSTEN  tcrm.c2.
